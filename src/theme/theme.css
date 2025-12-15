@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+
+:root{
+    --primary-color: #D3DAD9;
+    --secondary-color: #715A5A;
+    --background-color: #37353E;
+
+}
+
+.bg-primary{
+    background-color: var(--background-color);
+}
+
+.p-float-label textarea:focus ~ label,
+.p-float-label textarea.p-filled ~ label {
+    top: -0.5rem;
+    font-size: 1rem;
+}
+
+.p-float-label input:focus ~ label,
+.p-float-label input.p-filled ~ label {
+    top: -0.5rem;
+    font-size: 1rem;
+}
+
+.p-float-label input ~ label {
+    top: 0.8rem;
+}
